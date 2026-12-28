@@ -92,7 +92,7 @@ def as_docx(spec):
 
     fp = d.sections[0].footer.paragraphs[0]
     fp.alignment = WD_ALIGN_PARAGRAPH.LEFT
-    _run(fp, f'Wales Damp Proofing  ·  Jeff Webb PCAQT 957  '
+    _run(fp, f'Wales Damp Proofing  ·  Jeff Webb PCAQT 957  ·  07366 212425  '
              f'·  walesdampproofing.co.uk  ·  {spec["stem"][:2]} {spec["title"]}',
          7, colour=MID)
 
@@ -122,7 +122,7 @@ def as_html(spec):
 </style></head><body>
 <div class="mast">{MARK}
   <div class="who"><b>Wales Damp Proofing</b><span>Damp &amp; timber &middot; PCA qualified</span></div>
-  <div class="contact">contact@walesdampproofing.co.uk<br>walesdampproofing.co.uk</div>
+  <div class="contact">07366 212425<br>contact@walesdampproofing.co.uk<br>walesdampproofing.co.uk</div>
 </div>
 <h1 style="font-size:17pt">{e(spec["title"])}</h1>
 <p class="small" style="font-size:9.4pt;margin-bottom:4px">{e(spec["strap"])}</p>''']
