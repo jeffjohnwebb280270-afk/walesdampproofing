@@ -46,7 +46,6 @@
   "name": "Wales Damp Proofing",
   "description": "Independent PCA-qualified damp and timber surveys and remedial works, covering the whole of Wales.",
   "url": "https://www.walesdampproofing.co.uk/",
-  "telephone": "+447366212425",
   "email": "contact@walesdampproofing.co.uk",
   "areaServed": [
     { "@type": "City", "name": "Bangor", "containedInPlace": { "@type": "AdministrativeArea", "name": "Gwynedd" } },
@@ -435,8 +434,8 @@ table.cmp td b{font-weight:700}
     <a class="btn btn--go" href="/request">Request a survey</a>
   </div>
   <div class="callbar"><div class="wrap">
-    <span>Speak to a surveyor</span>
-    <a href="tel:+447366212425">07366 212425</a>
+    <span>Email a surveyor</span>
+    <a href="mailto:contact@walesdampproofing.co.uk">contact@walesdampproofing.co.uk</a>
     <span class="hrs">Mon&ndash;Fri 8am&ndash;6pm</span>
   </div></div>
 </header>
@@ -449,7 +448,7 @@ table.cmp td b{font-weight:700}
     <p class="lede">A university city of Victorian terraces and slate-walled stone, in one of the wettest corners of Britain, with a rental market running at high occupancy nine months a year. That combination produces a very particular kind of damp — and it is almost never what the treatment quote says it is.</p>
     <div class="btnrow">
       <a class="btn btn--go" href="/request">Request a survey in Bangor</a>
-      <a class="btn" href="tel:+447366212425">07366 212425</a>
+      <a class="btn" href="mailto:contact@walesdampproofing.co.uk">Email us</a>
     </div>
   </div>
 </section>
@@ -557,7 +556,6 @@ table.cmp td b{font-weight:700}
       <div class="foot-col">
         <h4>Get In Touch</h4>
         <ul>
-          <li><a href="tel:+447366212425">07366 212425</a></li>
           <li><a href="mailto:contact@walesdampproofing.co.uk">contact@walesdampproofing.co.uk</a></li>
           <li><a href="/request">Request a survey</a></li>
         <li><a href="/blog">Damp advice</a></li>
@@ -664,7 +662,7 @@ document.querySelectorAll('.acc button').forEach(b=>{
       form.classList.add('submitted');
     }catch(err){
       btn.disabled = false; btn.textContent = label;
-      flash('That did not send — call ' + '07366 212425' + ' or email ' + 'contact@walesdampproofing.co.uk' + ' and we will pick it up directly.', true);
+      flash('That did not send — email ' + 'contact@walesdampproofing.co.uk' + ' and we will pick it up directly.', true);
     }
   });
   function flash(msg, persist){
