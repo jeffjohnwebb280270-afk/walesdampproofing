@@ -2,7 +2,7 @@ WALES DAMP PROOFING — LANDLORD & AGENT PACK
 Independent PCA-qualified damp and timber surveys across Wales.
 
 Jeff Webb, PCA Qualified Technician (PCAQT) — Damp and Timber, cert. no. 957
-contact@walesdampproofing.co.uk  ·  walesdampproofing.co.uk
+07366 212425  ·  contact@walesdampproofing.co.uk  ·  walesdampproofing.co.uk
 
 
 WHAT IS IN HERE
