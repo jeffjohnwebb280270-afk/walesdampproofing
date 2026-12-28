@@ -36,7 +36,6 @@
   "name": "Wales Damp Proofing",
   "description": "Arolygon lleithder a phren annibynnol, cymwysedig gan y PCA, a gwaith adfer, yn cwmpasu Cymru gyfan.",
   "url": "https://www.walesdampproofing.co.uk/cy/",
-  "telephone": "+447366212425",
   "email": "contact@walesdampproofing.co.uk",
   "areaServed": { "@type": "AdministrativeArea", "name": "Wales" },
   "priceRange": "££",
@@ -410,8 +409,8 @@ table.cmp td b{font-weight:700}
     <a class="btn btn--go" href="/cy/request">Gofyn am arolwg</a>
   </div>
   <div class="callbar"><div class="wrap">
-    <span>Siaradwch ag arolygydd</span>
-    <a href="tel:+447366212425">07366 212425</a>
+    <span>E-bostiwch arolygydd</span>
+    <a href="mailto:contact@walesdampproofing.co.uk">contact@walesdampproofing.co.uk</a>
     <span class="hrs">Llun&ndash;Gwener 8am&ndash;6pm</span>
   </div></div>
 </header>
@@ -438,7 +437,6 @@ table.cmp td b{font-weight:700}
           <li style="color:var(--ink)"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--red)"><path d="M20 6 9 17l-5-5"/></svg>Amserlen gostiedig y gallwch fynd â hi at unrhyw gontractwr</li>
         </ul>
         <div class="cta-contacts" style="border-top-color:var(--line)">
-          <div><div class="lbl">Ffonio</div><div class="val"><a href="tel:+447366212425" style="color:var(--ink)">07366 212425</a></div></div>
           <div><div class="lbl">E-bost</div><div class="val" style="font-size:16px"><a href="mailto:contact@walesdampproofing.co.uk" style="color:var(--ink)">contact@walesdampproofing.co.uk</a></div></div>
         </div>
       </div>
@@ -527,7 +525,6 @@ table.cmp td b{font-weight:700}
       <div class="foot-col">
         <h4>Cysylltwch â Ni</h4>
         <ul>
-          <li><a href="tel:+447366212425">07366 212425</a></li>
           <li><a href="mailto:contact@walesdampproofing.co.uk">contact@walesdampproofing.co.uk</a></li>
           <li><a href="/cy/request">Gofyn am arolwg</a></li>
           <li><a href="https://dampcheck-wales.vercel.app" target="_blank" rel="noopener">DampCheck Cymru &mdash; offeryn tenantiaid am ddim &#8599;</a></li>
@@ -633,7 +630,7 @@ document.querySelectorAll('.acc button').forEach(b=>{
       form.classList.add('submitted');
     }catch(err){
       btn.disabled = false; btn.textContent = label;
-      flash('Wnaeth hynny ddim anfon — ffoniwch ' + '07366 212425' + ' neu e-bostiwch ' + 'contact@walesdampproofing.co.uk' + ' a byddwn yn ymdrin ag ef yn uniongyrchol.', true);
+      flash('Wnaeth hynny ddim anfon — e-bostiwch ' + 'contact@walesdampproofing.co.uk' + ' a byddwn yn ymdrin ag ef yn uniongyrchol.', true);
     }
   });
   function flash(msg, persist){

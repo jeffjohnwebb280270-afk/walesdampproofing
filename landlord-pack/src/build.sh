@@ -14,7 +14,7 @@ python3 "$here/make_templates.py"          # writes .docx and .html to build/
 
 for f in "$here"/0[1-3]-*.html "$out"/0[4-6]-*.html; do
   name="$(basename "${f%.html}")"
-  /opt/pw-browsers/chromium --headless --disable-gpu --no-sandbox \
+  ${CHROME:-/opt/pw-browsers/chromium} --headless --disable-gpu --no-sandbox \
     --no-pdf-header-footer --print-to-pdf-no-header \
     --print-to-pdf="$out/$name.pdf" "file://$f" 2>/dev/null
 done
